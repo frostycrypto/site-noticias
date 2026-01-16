@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Notícias Hoje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Notícias Hoje</h1>
+        <nav>
+            <a href="#tecnologia">Tecnologia</a>
+            <a href="#esportes">Esportes</a>
+            <a href="#entretenimento">Entretenimento</a>
+        </nav>
+    </header>
+
+    <section id="tecnologia">
+        <h2>Tecnologia</h2>
+        <article>
+            <h3>Python cresce no mercado de TI</h3>
+            <p>Python continua sendo uma das linguagens mais populares para desenvolvedores...</p>
+        </article>
+    </section>
+
+    <section id="esportes">
+        <h2>Esportes</h2>
+        <article>
+            <h3>Campeonato de futebol local</h3>
+            <p>Time universitário vence campeonato regional com vitória surpreendente...</p>
+        </article>
+    </section>
+
+    <section id="entretenimento">
+        <h2>Entretenimento</h2>
+        <article>
+            <h3>Filme de ficção científica estreia hoje</h3>
+            <p>Nova produção de ficção científica estreia nos cinemas e promete grande público...</p>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Notícias Hoje</p>
+    </footer>
+</body>
+</html>
